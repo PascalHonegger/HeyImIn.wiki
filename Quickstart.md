@@ -22,7 +22,7 @@ The database can be any technology, but for simplicity this project uses a Micro
   * Should be run automatically using Visual Studio
 
 ## Configuration
-How to specify configuration values and which options are available is described in detail in it's own [configuration page](https://TODO.com)
+How to specify configuration values and which options are available is described in detail in it's own [configuration page](https://github.com/PascalHonegger/HeyImIn/wiki/Configuration)
 
 ## Helpful links
 * [Angular CLI](https://angular.io/cli)
