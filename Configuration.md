@@ -1,3 +1,3 @@
-* Configuration is set using environment variable
-* TODO link to code file with possible values
-* TODO Give common examples
+* Values for all configurations can be set using the environment variables, using a double underscore (__) to handle hierarchy.
+* All possible configuration values are listed in the [appsettings.json](https://github.com/PascalHonegger/HeyImIn/blob/master/Backend/WebApplication/appsettings.json) file
+* For example, to configure the session timeout to be 14 days, you would set the environment variable `HeyImInConfiguration__TimeSpans__InactiveSessionTimeout` to the value `14.00:00`
